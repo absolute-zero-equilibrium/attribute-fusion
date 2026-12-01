@@ -1,0 +1,1073 @@
+{
+  "cards": [
+    {
+      "id": "0",
+      "name": "ICBM",
+      "req": [
+        "Component",
+        "Component"
+      ],
+      "desc": "Launch an ICBM, which deals +8 DMG. Discard after use.",
+      "copies": 2
+    },
+    {
+      "id": "1",
+      "name": "Reflection Sword",
+      "req": [],
+      "desc": "This card reflects 100% of the DMG back to the dealer. Discard after use.",
+      "copies": 3
+    },
+    {
+      "id": "2",
+      "name": "Domain Expansion",
+      "req": [
+        "Math"
+      ],
+      "desc": "Revive at 5 HP and take a turn. Refresh your defense turn. Take this out of the deck after it is used up.",
+      "copies": 1
+    },
+    {
+      "id": "3",
+      "name": "Cells Alignment",
+      "req": [
+        "Math"
+      ],
+      "desc": "Split the received damage into 3 turns. Divided damage must be all integers, in decreasing order.",
+      "copies": 2
+    },
+    {
+      "id": "4",
+      "name": "Oxidative Mitochondrial Damage",
+      "req": [],
+      "desc": "This card deals +1 DMG on its first turn. After you take damage, pass the card to another player. After that, the card does 2x DMG. You can not pass the card to the same person that gave you the card initially. (?)",
+      "copies": 0
+    },
+    {
+      "id": "5",
+      "name": "Cancer",
+      "req": [
+        "Chemical"
+      ],
+      "desc": "You are cancerous. From now on, you take 2x DMG. Once you are attacked, the player that attacked you will now have cancer and you are cured. However, you may also choose to discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "6",
+      "name": "OPL",
+      "req": [],
+      "desc": "Those who say “yes” take +4 DMG. Discard after use.",
+      "copies": 3
+    },
+    {
+      "id": "7",
+      "name": "OPL",
+      "req": [],
+      "desc": "Those who say “no” take +4 DMG. Discard after use.",
+      "copies": 2
+    },
+    {
+      "id": "8",
+      "name": "Entropy Loss Syndrome",
+      "req": [],
+      "desc": "Place in front of you. Every end of your turn, deal +5 DMG to a random player, including yourself.",
+      "copies": 1
+    },
+    {
+      "id": "9",
+      "name": "HCl",
+      "req": [],
+      "desc": "A player you choose takes +2 DMG for three turns. Alternatively, negate an NaOH in front of you. Discard after taking full damage.",
+      "copies": 3
+    },
+    {
+      "id": "10",
+      "name": "NaOH",
+      "req": [],
+      "desc": "A player you choose takes +2 DMG for three turns. Alternatively, negate an HCl in front of you. Discard after taking full damage.",
+      "copies": 3
+    },
+    {
+      "id": "11",
+      "name": "Electronegativity",
+      "req": [],
+      "desc": "A player you choose takes an additional +3 DMG for 3 turns. Place this card in front of them. After use duration has passed, discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "12",
+      "name": "Russian Roulette",
+      "req": [
+        "Physical",
+        "Physical"
+      ],
+      "desc": "Pick a random player including yourself. That player takes (their HP - 1) DMG. This will remain on field for 1d6 turns, happening after the person who played this has gone. After use duration has passed, discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "13",
+      "name": "Stim",
+      "req": [
+        "Biological"
+      ],
+      "desc": "Heal +5 HP. Discard after use.",
+      "copies": 5
+    },
+    {
+      "id": "14",
+      "name": "Negative One",
+      "req": [
+        "Math"
+      ],
+      "desc": "DMG received is multiplied by -1. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "15",
+      "name": "Endosymbiosis",
+      "req": [],
+      "desc": "Pick a player. Your HP is now average between the two of you. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "16",
+      "name": "Accelerated Mitosis",
+      "req": [
+        "Biological"
+      ],
+      "desc": "If you took damage last turn, heal + 3 HP. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "17",
+      "name": "Osmosis",
+      "req": [
+        "Biological"
+      ],
+      "desc": "Deal +3 DMG to another player and heal +3 HP. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "18",
+      "name": "Immune Response",
+      "req": [],
+      "desc": "Heal +2 HP and remove a negative status effect. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "19",
+      "name": "Cellular Respiration",
+      "req": [
+        "Biological"
+      ],
+      "desc": "Heal +3 HP if you are below 5 HP, heal +5 HP. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "20",
+      "name": "Natural Selection",
+      "req": [
+        "Biological"
+      ],
+      "desc": "If you have the least HP of everyone in the game, heal +6 HP. Otherwise, heal +2 HP. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "21",
+      "name": "Bunny Overflow",
+      "req": [
+        "Biological"
+      ],
+      "desc": "Place this card in front of you. You heal +1 HP on the first turn. On your second turn, it heals +2 HP. This continues until healing +4 HP per turn. After use duration has passed, discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "22",
+      "name": "Extraneous Solution",
+      "req": [
+        "Math"
+      ],
+      "desc": "If the attack deals more than 50% HP worth of damage, cap it at 50% of your HP. Discard after use.",
+      "copies": 3
+    },
+    {
+      "id": "23",
+      "name": "Organic Log",
+      "req": [
+        "Math"
+      ],
+      "desc": "Disable a card for 2 turns. Discard after use.",
+      "copies": 2
+    },
+    {
+      "id": "24",
+      "name": "Fibonacci",
+      "req": [
+        "Math"
+      ],
+      "desc": "Heal +2 HP this turn, +3 HP next turn, and +5 HP two turns later. After use duration has passed, discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "25",
+      "name": "Jeremiah",
+      "req": [],
+      "desc": "Revive a dead person. They draw 1 attribute and 3 cards. They do not lose or win and do not die until the owner dies.",
+      "copies": 1
+    },
+    {
+      "id": "26",
+      "name": "Magnus Force",
+      "req": [
+        "Physical"
+      ],
+      "desc": "Stand up and spin wildly in a circle and become dizzy. Deal +3 DMG to everybody around you, including you. Discard after use.",
+      "copies": 2
+    },
+    {
+      "id": "27",
+      "name": "Metal Pipe",
+      "req": [
+        "Physical"
+      ],
+      "desc": "BONK. Bonk someone in the head and deal +3 DMG to any player. Due to brain cell loss, they can’t draw on their next turn. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "28",
+      "name": "Mitosis",
+      "req": [
+        "Biological"
+      ],
+      "desc": "Heal +5 HP but incoming DMG for the next 2 turns does +1 DMG. After use duration has passed, discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "29",
+      "name": "Trigonometrics",
+      "req": [
+        "Math"
+      ],
+      "desc": "Heal +1 HP and deal +1 DMG back. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "30",
+      "name": "Orbital Railcannon Strike",
+      "req": [
+        "Physical",
+        "Physical"
+      ],
+      "desc": "Deal +5 DMG. Discard after use.",
+      "copies": 3
+    },
+    {
+      "id": "31",
+      "name": "Orbital 380mm HE Barrage",
+      "req": [
+        "Chemical"
+      ],
+      "desc": "Deal +2 DMG to everyone and +3 DMG to yourself. Hits everyone except you with the chemical attribute. Discard after use.",
+      "copies": 2
+    },
+    {
+      "id": "32",
+      "name": "Thermal Dissipation",
+      "req": [
+        "Math"
+      ],
+      "desc": "Inflict 2 stacks of incendiary effect onto the attacker. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "33",
+      "name": "Tactical Insertion Vector",
+      "req": [
+        "Math",
+        "Chemical"
+      ],
+      "desc": "Take 1.5x incoming damage and add 50% of that incoming damage onto your next attack. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "34",
+      "name": "Entropy Suppression",
+      "req": [],
+      "desc": "You may swap out 1 attribute on any item for another in the attribute deck. Reshuffle the attribute deck afterwards. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "35",
+      "name": "C4 Pack",
+      "req": [
+        "Chemical",
+        "Component"
+      ],
+      "desc": "Deals +3 DMG to two adjacent people. Discard after use.",
+      "copies": 2
+    },
+    {
+      "id": "36",
+      "name": "Divine Foresight",
+      "req": [],
+      "desc": "Look through the attribute pile and pick 1 to swap with another attribute in your attribute hand. Reshuffle afterwards. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "37",
+      "name": "Mysterious Concoction",
+      "req": [
+        "Chemical",
+        "Chemical",
+        "Chemical"
+      ],
+      "desc": "Toss at someone, which can be yourself. Deals +0 DMG. Discard after use.",
+      "copies": 3
+    },
+    {
+      "id": "38",
+      "name": "Catalytic Converter",
+      "req": [
+        "Math"
+      ],
+      "desc": "Turns all Incendiary and Caustic Fumes statuses into +3 HP per effect. Remove said statuses. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "39",
+      "name": "Statistically Significant",
+      "req": [],
+      "desc": "The next randomly selected player can’t be you. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "40",
+      "name": "Excess Damage Mitigation",
+      "req": [],
+      "desc": "When you are hit below or are 5 HP, stay at 5 HP or below and spillover extra damage onto an adjacent player. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "41",
+      "name": "Anti Anti-Tank",
+      "req": [
+        "Math"
+      ],
+      "desc": "Take 0.5x the damage you would’ve taken. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "42",
+      "name": "“↑→↓↓↓”",
+      "req": [],
+      "desc": "Destroys all attributes associated with an item. Although it is a defense card, this will not use up your defense turn. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "43",
+      "name": "SOS Flare",
+      "req": [
+        "Biological",
+        "Math"
+      ],
+      "desc": "Gain +8 HP. After three rounds, take +10 DMG. After use duration has passed, discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "44",
+      "name": "Solo Silo",
+      "req": [],
+      "desc": "Negate a player's defense card and negate all healing from the said card. This is played as a reaction to someone’s defense turn and does not consume your defense or playable card turn. Discard after use.",
+      "copies": 3
+    },
+    {
+      "id": "45",
+      "name": "EM Jammer",
+      "req": [],
+      "desc": "You have a second defense turn. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "46",
+      "name": "SN2",
+      "req": [],
+      "desc": "Take another turn, which refreshes your defense turn. Reverse the turn order. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "47",
+      "name": ".50 BMG",
+      "req": [],
+      "desc": "Deal +1 DMG. Remove a card in front of anyone, including yourself. Discard after use.",
+      "copies": 2
+    },
+    {
+      "id": "48",
+      "name": "Anima Conduit",
+      "req": [],
+      "desc": "If you kill someone, heal for +5 HP. This card procs automatically, without using up your playing or defense turns. Discard after proc.",
+      "copies": 3
+    },
+    {
+      "id": "49",
+      "name": "GBU-57 MOP",
+      "req": [
+        "Component",
+        "Chemical"
+      ],
+      "desc": "Place this card in front of a player. This card takes 2 rounds to activate. This card uses up 2 defense cards to be neutralized fully. Deals +6 True DMG. If not neutralized, negates any played defense cards that's been put into neutralizing this. After use duration has passed, discard this card.",
+      "copies": 2
+    },
+    {
+      "id": "50",
+      "name": "Po-210",
+      "req": [
+        "Physical"
+      ],
+      "desc": "Place this in front of a player. When it is that player’s turn, roll a d4. If a 1 is rolled, it decays, dealing +4 DMG. Else, use your defense turn to pass this to another player. After use duration has passed, discard this card.",
+      "copies": 3
+    },
+    {
+      "id": "51",
+      "name": "Ruby-tainted Sacrificial Altar",
+      "req": [],
+      "desc": "Sacrifice 10 HP to negate someone’s defense card.",
+      "copies": 1
+    },
+    {
+      "id": "52",
+      "name": "Complex Resolution",
+      "req": [
+        "Math"
+      ],
+      "desc": "Store all incoming damage in a complex vector. In 2 turns, all the damage hits at once. After use duration has passed, discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "53",
+      "name": "Enigma Resonator",
+      "req": [],
+      "desc": "Multiplies a card’s DMG by x3 if it comes without attributes. Can be played with another card or used to modify a card on field.",
+      "copies": 1
+    },
+    {
+      "id": "54",
+      "name": "Attrition",
+      "req": [],
+      "desc": "Deals +2 DMG every turn, until the target is dead.",
+      "copies": 1
+    },
+    {
+      "id": "55",
+      "name": "Beacon of Hope",
+      "req": [],
+      "desc": "Multiplies all numbers on another card by x2 if it comes without attributes. Can be played with another card or used to modify a card on field.",
+      "copies": 1
+    },
+    {
+      "id": "56",
+      "name": "Orbital Cannon",
+      "req": [],
+      "desc": "You are immune for 1 turn. Take this out of the deck after it is used up.",
+      "copies": 1
+    },
+    {
+      "id": "57",
+      "name": "Soul Cursed Knife",
+      "req": [],
+      "desc": "Deal +3 DMG. Use 2 HP to increase this weapon to +5 DMG.",
+      "copies": 1
+    },
+    {
+      "id": "58",
+      "name": "Spirit Mask",
+      "req": [],
+      "desc": "Revive at 1 HP and immediately take a turn. Take +5 True DMG in two turns. Take this out of the deck after it is used up.",
+      "copies": 1
+    },
+    {
+      "id": "59",
+      "name": "Eternal Inferno",
+      "req": [],
+      "desc": "Convert a card’s DMG to True DMG, which can only be blocked by: Orbital Cannon, Negative One, Reflection Sword and Extraneous Solution.",
+      "copies": 1
+    },
+    {
+      "id": "60",
+      "name": "Subzero Cooling Tower",
+      "req": [],
+      "desc": "Take 0.5x True DMG or exhaust the damage to someone adjacent to you. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "61",
+      "name": "Diels-Alder Cycloaddition",
+      "req": [],
+      "desc": "Play two cards at the same time. Before you play, you may interchange attributes between these two cards. Discard this card.",
+      "copies": 1
+    },
+    {
+      "id": "62",
+      "name": "Jahn-Teller Distortion",
+      "req": [
+        "Math"
+      ],
+      "desc": "If an AOE attack hits you, choose one person in the AOE to take x2 DMG and everyone else takes +0 DMG. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "63",
+      "name": "Carnot Cycle",
+      "req": [],
+      "desc": "If you have this card, subzero cooling tower and eternal inferno, gain +1 card slot and pick out a card from the entire deck and pick out any desired attributes that comes with it. Discard this card, Subzero Cooling Tower and Eternal Inferno. (?)",
+      "copies": 0
+    },
+    {
+      "id": "64",
+      "name": "Lagrange Multiplier",
+      "req": [],
+      "desc": "If your hand consists of this card and another card, multiply all numbers on the other card by x1.5.",
+      "copies": 1
+    },
+    {
+      "id": "65",
+      "name": "Saddle Point",
+      "req": [],
+      "desc": "If the incoming DMG is between 3 - 5, take 0 DMG. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "66",
+      "name": "Orbital Napalm Barrage",
+      "req": [
+        "Physical",
+        "Physical"
+      ],
+      "desc": "Deals +4 DMG to everyone, inflicting everyone with incendiary. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "67",
+      "name": "Rate of Change",
+      "req": [
+        "Math"
+      ],
+      "desc": "When defending, if the incoming attack deals 5+ DMG, reduce it by 1 DMG and apply Frostbite to the attacker. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "68",
+      "name": "Convergence Test",
+      "req": [
+        "Math"
+      ],
+      "desc": "When defending against an attack that targets multiple players, apply both Incendiary and Frostbite to the attacker. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "69",
+      "name": "Chain Rule",
+      "req": [
+        "Math"
+      ],
+      "desc": "When defending against someone with an elemental effect, apply the effects they currently have on them. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "70",
+      "name": "Set Intersection",
+      "req": [
+        "Math"
+      ],
+      "desc": "If you at least share one elemental effect with the attacker, reduce it by 1 DMG and move all your elemental effects on you to them. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "71",
+      "name": "Supercooled Water",
+      "req": [
+        "Chemical"
+      ],
+      "desc": "Deal +4 DMG. If the target uses a defense card, apply Frostbite to them. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "72",
+      "name": "Ice Nucleation",
+      "req": [
+        "Physical",
+        "Chemical"
+      ],
+      "desc": "Deal +3 DMG. If the target already has Frostbite, apply Frostbite to one of their adjacent players. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "73",
+      "name": "Acid Deposition",
+      "req": [],
+      "desc": "Place in front of a player. The next time they receive an elemental effect, apply Erosion as well. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "74",
+      "name": "Corrosion Inhibitor Failure",
+      "req": [
+        "Physical",
+        "Chemical"
+      ],
+      "desc": "Deal +2 DMG. If the target has no elemental effects, apply Erosion. (?)",
+      "copies": 0
+    },
+    {
+      "id": "75",
+      "name": "Oxidation Chain Reaction",
+      "req": [],
+      "desc": "Apply Erosion to one player. If it triggers, apply Erosion to another player who doesn’t already have it. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "76",
+      "name": "Airborne Transmission",
+      "req": [
+        "Chemical",
+        "Chemical"
+      ],
+      "desc": "Deal +3 DMG, applying 2 Erosion to a player. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "77",
+      "name": "Natural Disaster",
+      "req": [],
+      "desc": "All players with more HP than you take +4 DMG. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "78",
+      "name": "我爱冰箱",
+      "req": [],
+      "desc": "Place in front you. Excluding yourself, the next player to receive 4+ DMG receives Frostbite. Discard after use.",
+      "copies": 1
+    },
+    {
+      "id": "79",
+      "name": "Big Red Panic Button",
+      "req": [],
+      "desc": "Discard one additional card in your hand to reduce incoming damage by +4 DMG.",
+      "copies": 1
+    },
+    {
+      "id": "80",
+      "name": "CMB",
+      "req": [],
+      "desc": "Pull the bottom 3 cards from the discard pile.",
+      "copies": 1
+    },
+    {
+      "id": "81",
+      "name": "Diamond Axe",
+      "req": [
+        "Physical"
+      ],
+      "desc": "Deals +3 DMG.",
+      "copies": 2
+    },
+    {
+      "id": "82",
+      "name": "DSS",
+      "req": [],
+      "desc": "Pick one person. You deal x1.5 DMG to them but deal 0.75x DMG to everyone else. Only after that person has died can you pick another target.",
+      "copies": 1
+    },
+    {
+      "id": "83",
+      "name": "Hero of the Highest Honor",
+      "req": [],
+      "desc": "Deal x2 DMG to the last person that attacked someone. If they die, heal +2 HP.",
+      "copies": 1
+    }
+  ],
+  "attrs": {
+    "Component": [
+      {
+        "name": "Titanium Alloy",
+        "type": "Component",
+        "desc": "Multiply card DMG by 1.5x.",
+        "copies": 1
+      },
+      {
+        "name": "Comms Uplink Failure",
+        "type": "Component",
+        "desc": "Damage is delayed to next turn",
+        "copies": 1
+      },
+      {
+        "name": "Graphene Circuitry",
+        "type": "Component",
+        "desc": "Bypasses the target’s defenses",
+        "copies": 1
+      },
+      {
+        "name": "Paper",
+        "type": "Component",
+        "desc": "Multiply card DMG by 0.3x.",
+        "copies": 1
+      },
+      {
+        "name": "Faulty Navigation System",
+        "type": "Component",
+        "desc": "50% chance to miss an attack",
+        "copies": 1
+      },
+      {
+        "name": "Spike",
+        "type": "Component",
+        "desc": "+1 DMG",
+        "copies": 1
+      },
+      {
+        "name": "Vampire Fangs",
+        "type": "Component",
+        "desc": "Heal 0.5x your DMG",
+        "copies": 1
+      },
+      {
+        "name": "Napalm-Infused Payload",
+        "type": "Component",
+        "desc": "+2 DMG and apply the incendiary effect to that player and all adjacent players",
+        "copies": 1
+      },
+      {
+        "name": "HE-primed module",
+        "type": "Component",
+        "desc": "+3 DMG to the person you target and +2 DMG to the people on the left and right.",
+        "copies": 1
+      },
+      {
+        "name": "Hydraulic failure",
+        "type": "Component",
+        "desc": "DMG is capped at 5 HP",
+        "copies": 1
+      },
+      {
+        "name": "Thermonuclear Payload",
+        "type": "Component",
+        "desc": "Multiply card DMG by 2x.",
+        "copies": 1
+      },
+      {
+        "name": "Rusty",
+        "type": "Component",
+        "desc": "Multiply card DMG by 0.5x.",
+        "copies": 1
+      },
+      {
+        "name": "Design Imperfection",
+        "type": "Component",
+        "desc": "-3 DMG.",
+        "copies": 1
+      },
+      {
+        "name": "Uncharged Battery",
+        "type": "Component",
+        "desc": "You can only target the people adjacent to you.",
+        "copies": 1
+      },
+      {
+        "name": "Precision Laser Guidance",
+        "type": "Component",
+        "desc": "Concentrate all your AOE DMG into 1 target.",
+        "copies": 1
+      },
+      {
+        "name": "Ceramic Capping",
+        "type": "Component",
+        "desc": "+2 DMG and deal 40% DMG as True DMG",
+        "copies": 1
+      }
+    ],
+    "Physical": [
+      {
+        "name": "Gravitational Force",
+        "type": "Physical",
+        "desc": "+2 DMG to all players",
+        "copies": 1
+      },
+      {
+        "name": "Lorentz Force",
+        "type": "Physical",
+        "desc": "Multiply card DMG by 2x.",
+        "copies": 1
+      },
+      {
+        "name": "Non-ideal inefficiency",
+        "type": "Physical",
+        "desc": "Multiply card DMG by 0.5x.",
+        "copies": 1
+      },
+      {
+        "name": "Superposition",
+        "type": "Physical",
+        "desc": "Heads: +3 DMG, Tails: -3 DMG to you",
+        "copies": 1
+      },
+      {
+        "name": "Wave-Particle Duality",
+        "type": "Physical",
+        "desc": "Attack a random player (including you)",
+        "copies": 1
+      },
+      {
+        "name": "Superconducting Acceleration",
+        "type": "Physical",
+        "desc": "Multiply card DMG by 3x.",
+        "copies": 1
+      },
+      {
+        "name": "Air resistance",
+        "type": "Physical",
+        "desc": "-3 DMG",
+        "copies": 1
+      },
+      {
+        "name": "Potential Well",
+        "type": "Physical",
+        "desc": "+3 DMG",
+        "copies": 1
+      },
+      {
+        "name": "Heisenberg Uncertainty",
+        "type": "Physical",
+        "desc": "Roll a d10. If 1-3, deal +0 DMG. If 4-9, deal normal DMG. If 10, multiply card DMG by 3x.",
+        "copies": 1
+      },
+      {
+        "name": "Lensing",
+        "type": "Physical",
+        "desc": "50% chance to miss an attack",
+        "copies": 1
+      },
+      {
+        "name": "Leakage Flux",
+        "type": "Physical",
+        "desc": "1 DMG is moved to another player",
+        "copies": 1
+      },
+      {
+        "name": "Quantum State Collapse",
+        "type": "Physical",
+        "desc": "Concentrate all your AOE DMG into 1 target.",
+        "copies": 1
+      },
+      {
+        "name": "Quantum Tunneling",
+        "type": "Physical",
+        "desc": "+2 DMG and deals 25% DMG as True DMG",
+        "copies": 1
+      },
+      {
+        "name": "ZPE",
+        "type": "Physical",
+        "desc": "If this card would do 0 DMG or less, do +1 True DMG.",
+        "copies": 1
+      }
+    ],
+    "Biological": [
+      {
+        "name": "Homeostasis",
+        "type": "Biological",
+        "desc": "Healing capped to +3 HP per turn",
+        "copies": 1
+      },
+      {
+        "name": "Placebo Effect",
+        "type": "Biological",
+        "desc": "Heads: Heal x2 HP, Tails: Heal x0.5 HP",
+        "copies": 1
+      },
+      {
+        "name": "Susceptibility",
+        "type": "Biological",
+        "desc": "Next damage to you is +2 DMG",
+        "copies": 1
+      },
+      {
+        "name": "Creatine",
+        "type": "Biological",
+        "desc": "Heal an additional +2 HP",
+        "copies": 1
+      },
+      {
+        "name": "Hyperplasia",
+        "type": "Biological",
+        "desc": "When you more than 3 HP, heal an additional +1 HP",
+        "copies": 1
+      },
+      {
+        "name": "ATP Surplus",
+        "type": "Biological",
+        "desc": "Take an extra turn.",
+        "copies": 1
+      },
+      {
+        "name": "Genetic recombination",
+        "type": "Biological",
+        "desc": "Deal +1 DMG to everyone.",
+        "copies": 1
+      },
+      {
+        "name": "Anaerobic respiration",
+        "type": "Biological",
+        "desc": "Heal +4 HP but skip your next turn.",
+        "copies": 1
+      },
+      {
+        "name": "Genetic Mutation",
+        "type": "Biological",
+        "desc": "On your turn, roll a d6. If 1-2, Heal +1 HP. If 3-4, Heal +3 HP. If 5-6, remove a negative status effect.",
+        "copies": 1
+      },
+      {
+        "name": "Symbiosis",
+        "type": "Biological",
+        "desc": "When someone else heals, heal +1 HP.",
+        "copies": 1
+      }
+    ],
+    "Chemical": [
+      {
+        "name": "Free-Radical Polymerization",
+        "type": "Chemical",
+        "desc": "Extend by 1 turn.",
+        "copies": 2
+      },
+      {
+        "name": "Incendiary",
+        "type": "Chemical",
+        "desc": "You are on fire. Take +2 DMG, which lasts for 2 turns. On each of your turns, you can spread the fire to someone on the left or right of the fire.",
+        "copies": 6
+      },
+      {
+        "name": "Caustic fumes",
+        "type": "Chemical",
+        "desc": "Skips your turn.",
+        "copies": 2
+      },
+      {
+        "name": "Corrosive fumes",
+        "type": "Chemical",
+        "desc": "You may not play any cards for 1 turn.",
+        "copies": 2
+      },
+      {
+        "name": "Flash point",
+        "type": "Chemical",
+        "desc": "You may not draw any cards for 1 turn.",
+        "copies": 2
+      },
+      {
+        "name": "Phenolphthalein indicator",
+        "type": "Chemical",
+        "desc": "You must show all your cards and their attributes for 1 turn.",
+        "copies": 2
+      },
+      {
+        "name": "Endothermic Reaction",
+        "type": "Chemical",
+        "desc": "You may not defend for 1 turn.",
+        "copies": 2
+      },
+      {
+        "name": "Vapor Pressure",
+        "type": "Chemical",
+        "desc": "Spreads chemical effects to neighboring players.",
+        "copies": 1
+      },
+      {
+        "name": "Amorphous Crystalline Structure",
+        "type": "Chemical",
+        "desc": "You take 1.5x DMG for 1 turn.",
+        "copies": 2
+      },
+      {
+        "name": "Frostbite",
+        "type": "Chemical",
+        "desc": "Take +1 DMG, which lasts for 3 turns. Your attacks also deal -2 DMG.",
+        "copies": 5
+      },
+      {
+        "name": "Erosion",
+        "type": "Chemical",
+        "desc": "Take +2 DMG, which lasts for 2 turns. If the person eroded is applied/already has an elemental effect other than erosion, move the elemental effects in front of an adjacent player you choose, and discard erosion.",
+        "copies": 3
+      }
+    ],
+    "Math": [
+      {
+        "name": "Intermediate Value Theorem",
+        "type": "Math",
+        "desc": "Heal +2 HP",
+        "copies": 1
+      },
+      {
+        "name": "Fundamental Theorem of Algebra",
+        "type": "Math",
+        "desc": "Deal +2 DMG on defense",
+        "copies": 1
+      },
+      {
+        "name": "Reciprocation Error",
+        "type": "Math",
+        "desc": "Multiply incoming DMG by 1.5x",
+        "copies": 1
+      },
+      {
+        "name": "Factoring",
+        "type": "Math",
+        "desc": "Bounce a chemical modifier to the player to the left or right of you.",
+        "copies": 1
+      },
+      {
+        "name": "Absolute Value",
+        "type": "Math",
+        "desc": "Gain +4 DMG on your next attack and gain the incendiary effect.",
+        "copies": 1
+      },
+      {
+        "name": "Einheit",
+        "type": "Math",
+        "desc": "Does nothing",
+        "copies": 1
+      },
+      {
+        "name": "e^x",
+        "type": "Math",
+        "desc": "Multiplies all healing and damage by x2",
+        "copies": 1
+      },
+      {
+        "name": "d/dx",
+        "type": "Math",
+        "desc": "Take the derivative of your healing and defense value.",
+        "copies": 1
+      },
+      {
+        "name": "Decay Factor",
+        "type": "Math",
+        "desc": "Multiply incoming DMG by 0.5x",
+        "copies": 1
+      },
+      {
+        "name": "Function Dilation",
+        "type": "Math",
+        "desc": "Reobtain your card after use once.",
+        "copies": 1
+      },
+      {
+        "name": "Schwarzschild Metric",
+        "type": "Math",
+        "desc": "Deal +1 DMG to everyone except you on defense",
+        "copies": 1
+      }
+    ]
+  }
+}
